@@ -1,0 +1,8 @@
+{
+  "name": "ATELIER",
+  "description": "Your imagination. Your design. Your ATELIER. Luxury fashion e-commerce and AI-powered clothing customization studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
